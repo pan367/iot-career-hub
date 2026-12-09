@@ -1,2 +1,2 @@
 /* 由 .github/workflows/auto-update.yml 自动生成,请勿手改 */
-window.SITE_UPDATED = { at: "2026-12-09 13:15" };
+window.SITE_UPDATED = { at: "2026-12-10 01:45" };
